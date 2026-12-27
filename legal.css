@@ -1,0 +1,8 @@
+*{box-sizing:border-box}
+body{margin:0;background:#dad3c9;color:#22142f;font:400 17px/1.6 Georgia,'Gelasio',serif}
+a{color:inherit;text-underline-offset:3px}:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:fixed;left:16px;top:-80px;background:#38213f;color:#fff;padding:12px 18px}.skip:focus{top:16px}
+header,footer,main{max-width:760px;margin:auto;padding:28px 20px}
+h1,h2,.brand{font-family:'Bodoni Moda',Didot,Georgia,serif;font-weight:400;line-height:1.15;color:#38213f}
+.brand{font-size:25px;text-decoration:none}h1{font-size:clamp(36px,6vw,56px);margin:16px 0 8px}h2{font-size:26px;margin:36px 0 8px}p{margin:0 0 12px}
+footer{border-top:1px solid rgba(56,33,63,.4)}.legal{display:flex;flex-wrap:wrap;gap:4px 26px}.legal a{padding:6px 0}
